@@ -80,3 +80,14 @@ Both thresholds are optional (0–1, medium <= strong) and fall back to the serv
 - Tokenization reads the whole text before truncating; a ~100 KB prompt adds ~40 ms on CPU.
 - Default cutoffs were fitted on 299 real omp requests against `claude-haiku-5.5` routing decisions, classifying the request alone (no session context): 60% three-tier agreement on held-out sessions, 28% routed one tier cheaper than Haiku chose. Tamarillo separates weak from the rest well (83% with one cut) but medium from strong poorly; re-fit on your own traffic.
 - GPU throughput depends heavily on the laptop power profile (power-saver capped this GPU to ~1/5 speed).
+
+## License and attribution
+
+The runtime code is licensed under the [Apache License 2.0](LICENSE).
+It uses the [Tamarillo prompt-complexity-router-small model](https://huggingface.co/Tamarillo/prompt-complexity-router-small),
+published by Tamarillo Open-Model Lab under Apache-2.0. `model/calibration.json`
+is copied from that model; `model/cases.json` contains outputs generated using it.
+The model weights and tokenizer are downloaded separately. This project is not
+affiliated with or endorsed by Tamarillo.
+
+Third-party dependencies and the NVIDIA CUDA toolkit are subject to their own licenses.

@@ -3,6 +3,7 @@ name = "tamarillo-router"
 version = "0.1.0"
 edition = "2021"
 description = "HTTP prompt-complexity classifier (Tamarillo router small) on a custom FP16 CUDA engine"
+license = "Apache-2.0"
 build = "build.rs"
 
 [dependencies]
