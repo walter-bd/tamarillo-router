@@ -1,0 +1,10 @@
+{
+  "temperature": 0.8392,
+  "calibrated_ece_strong": 0.04965,
+  "thr_25pct_strong_val": 0.68044,
+  "thr_50pct_strong_val": 0.28081,
+  "thr_75pct_strong_val": 0.10192,
+  "calibrated_thr_25pct_strong": 0.73429,
+  "calibrated_thr_50pct_strong": 0.26963,
+  "calibrated_thr_75pct_strong": 0.0767
+}
